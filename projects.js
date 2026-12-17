@@ -245,22 +245,6 @@ const PROJECTS = [
   },
 
   {
-    title: "Liquid Rocket Engine Development",
-    year: 3,
-    type: "SwanSEDS society project",
-    status: "Starting this year",
-    logo: "images/swanseds-logo.png",
-    description: `This year I'm continuing on the Swansea University Rocketry Society's liquid
-      rocket engine, building on my Year 2 cooling-channel work. The plan is conjugate heat
-      transfer modelling and ANSYS Fluent simulations of the nozzle's thermal performance,
-      alongside Fusion 360 component modelling.`,
-    tools: [],   // ← add software here once you've used it on this project
-    media: [
-      // ← no pictures yet: add lines like { src: "images/name.jpg", caption: "..." }
-    ],
-  },
-
-  {
     title: "In-Pipe Micro-Hydroelectric Turbine",
     year: 3,
     type: "",    // ← e.g. "Group design project"
@@ -269,7 +253,9 @@ const PROJECTS = [
       generator.`,
     tools: [],   // ← add the software you used
     media: [
-      // ← no pictures yet: add lines like { src: "images/name.jpg", caption: "..." }
+      { src: "images/turbine-spinning.mp4", caption: "Shrouded hydrokinetic turbine prototype spinning in the flume tank", poster: "images/turbine-spinning-poster.jpg" },
+      { src: "images/water-wheel.mp4", caption: "3D-printed water wheel prototype spinning in the flume tank", poster: "images/water-wheel-poster.jpg" },
+      { src: "images/measurable-voltage.mp4", caption: "Duratool D03143 multimeter recording measurable voltage output from the submerged turbine prototype", poster: "images/measurable-voltage-poster.jpg" },
     ],
   },
 

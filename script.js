@@ -701,7 +701,7 @@
       if (m.type === "video") {
         node = el("video", {
           class: "lb-dyn", src: m.src, poster: m.poster || null,
-          controls: true, autoplay: true, playsinline: true
+          controls: true, autoplay: true, playsinline: true, preload: "metadata"
         });
       } else if (m.type === "youtube") {
         node = el("iframe", {
