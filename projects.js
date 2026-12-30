@@ -253,6 +253,8 @@ const PROJECTS = [
       generator.`,
     tools: [],   // ← add the software you used
     media: [
+      { src: "images/turbine-exploded-view.png", caption: "BS 8888 Exploded View Assembly Drawing (FA-001)" },
+      { src: "images/turbine-blades.jpg", caption: "3D-printed 4-blade rotor inside the black outer ring gear alongside the light-blue shroud assembly with roller bearings" },
       { src: "images/turbine-spinning.mp4", caption: "Shrouded hydrokinetic turbine prototype spinning in the flume tank", poster: "images/turbine-spinning-poster.jpg" },
       { src: "images/water-wheel.mp4", caption: "3D-printed water wheel prototype spinning in the flume tank", poster: "images/water-wheel-poster.jpg" },
       { src: "images/measurable-voltage.mp4", caption: "Duratool D03143 multimeter recording measurable voltage output from the submerged turbine prototype", poster: "images/measurable-voltage-poster.jpg" },

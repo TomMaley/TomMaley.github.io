@@ -796,6 +796,12 @@ h1, h2, h3, h4 {
   max-width: 50ch;
 }
 
+.contact .contact-location {
+  margin-top: 10px;
+  color: #9fb0c9;
+  font-size: 0.95rem;
+}
+
 .contact-links {
   display: flex;
   flex-wrap: wrap;

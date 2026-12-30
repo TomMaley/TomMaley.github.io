@@ -155,8 +155,9 @@
         .forEach(function (i) { heroLinks.append(button(i, "btn-ghost")); });
     }
     if (contactLinks) {
+      var hasPrimary = contactLinks.querySelector(".btn-primary") !== null;
       items.forEach(function (i, idx) {
-        contactLinks.append(button(i, idx === 0 ? "btn-primary" : "btn-ghost"));
+        contactLinks.append(button(i, !hasPrimary && idx === 0 ? "btn-primary" : "btn-ghost"));
       });
     }
   }
